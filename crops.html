@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manage Crops</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header>
+    
+      <div class="logo">🌱 CropYield</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="crops.html" class="active">Crops</a></li>
+        <li><a href="yield.html">Yield</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-section">
+      <h2>Add New Crop</h2>
+      <form id="cropForm" class="form-card">
+        <label for="cropName">Select Crop:</label>
+        <select id="cropName" required>
+          <option value="">--Select Crop--</option>
+          <option value="Wheat">Wheat</option>
+          <option value="Rice">Rice</option>
+          <option value="Maize">Maize</option>
+          <option value="Tomato">Tomato</option>
+        </select>
+
+        <label for="cropArea">Area (acres):</label>
+        <input type="number" id="cropArea" placeholder="Enter area" required>
+
+        <label for="expectedYield">Expected Yield (tons):</label>
+        <input type="number" id="expectedYield" placeholder="Enter expected yield" required>
+
+        <div class="card" id="recommendedCard" style="display:none;">
+          <h3>🌿 Recommended Requirements</h3>
+          <p><strong>Weather:</strong> <span id="recWeather"></span></p>
+          <p><strong>Sunlight:</strong> <span id="recSunlight"></span></p>
+          <p><strong>Water:</strong> <span id="recWater"></span></p>
+          <p><strong>Fertilizers:</strong> <span id="recFertilizers"></span></p>
+        </div>
+
+        <button type="submit" class="btn">Add Crop</button>
+      </form>
+    </section>
+
+    <section class="page-section">
+      <h2>All Crops</h2>
+      <div id="cropList" class="grid-container"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
