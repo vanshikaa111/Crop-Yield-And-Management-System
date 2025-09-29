@@ -23,7 +23,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const cropListDiv = document.getElementById("cropList");
 
-  // Show recommendation when crop is selected
   cropName.addEventListener("change", () => {
     const selected = cropName.value;
     if (selected && cropData[selected]) {
